@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/docker-compose.yml/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="UserService/UserService.csproj" />
+  <Project Path="WorkItemService/WorkItemService.csproj" />
+</Solution>

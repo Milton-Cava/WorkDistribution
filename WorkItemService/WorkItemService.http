@@ -1,0 +1,6 @@
+@WorkItemService_HostAddress = http://localhost:5205
+
+GET {{WorkItemService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
