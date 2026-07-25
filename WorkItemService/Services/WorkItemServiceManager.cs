@@ -24,7 +24,7 @@ namespace WorkItemService.Services
                 DueDate = x.DueDate,
                 Priority = x.Priority,
                 Status = x.Status,
-                AssignedUser = x.AssignedUser,
+                AssignedUserId = x.AssignedUserId,
                 CreatedAt = x.CreatedAt
             });
         }
@@ -44,7 +44,7 @@ namespace WorkItemService.Services
                 DueDate = item.DueDate,
                 Priority = item.Priority,
                 Status = item.Status,
-                AssignedUser = item.AssignedUser,
+                AssignedUserId = item.AssignedUserId,
                 CreatedAt = item.CreatedAt
             };
         }
@@ -70,7 +70,7 @@ namespace WorkItemService.Services
                 DueDate = created.DueDate,
                 Priority = created.Priority,
                 Status = created.Status,
-                AssignedUser = created.AssignedUser,
+                AssignedUserId = created.AssignedUserId,
                 CreatedAt = created.CreatedAt
             };
         }

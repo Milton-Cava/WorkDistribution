@@ -8,5 +8,9 @@ namespace WorkItemService.Interfaces
         Task<WorkItem?> GetByIdAsync(int id);
         Task<WorkItem> CreateAsync(WorkItem workItem);
         Task UpdateAsync(WorkItem workItem);
+
+        //consultamos que tareas estan pendientes y cuales estan asignadas a un usuario
+        Task<IEnumerable<WorkItem>> GetPendingAsync();
+        Task<IEnumerable<WorkItem>> GetAssignedToUserAsync(int userId);
     }
 }

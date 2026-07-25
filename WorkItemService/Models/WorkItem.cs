@@ -12,7 +12,7 @@
 
         public string Status { get; set; } = "Pending";
 
-        public string? AssignedUser { get; set; }
+        public int? AssignedUserId { get; set; }
 
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
 

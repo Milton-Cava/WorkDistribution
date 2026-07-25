@@ -36,5 +36,18 @@ namespace WorkItemService.Repositories
             await _context.SaveChangesAsync();
         }
 
+        public async Task<IEnumerable<WorkItem>> GetPendingAsync()
+        {
+            return  await _context.WorkItems
+                .Where(w => w.Status == "Pending")
+                .ToListAsync();
+        }
+
+        public async Task<IEnumerable<WorkItem>> GetAssignedToUserAsync(int userId)
+        {
+            return await _context.WorkItems
+                .Where(w =>w.AssignedUserId == userId)
+                .ToListAsync();
+        }
     }
 }
