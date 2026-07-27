@@ -23,31 +23,35 @@ namespace WorkItemService.Services
         {
             //obtiene los usuarios activos
             var users = await GetAvailableUsersAsync();
-
-            //obtiene los workItems pendientes ordnados
-            var pendingItems = await GetPendingItemsAsync();
-
-            // recorre cada WorkItem pendiente
-            foreach (var item in pendingItems)
+            //Mientras existan WorkItems pendientes, se obtiene nuevamente 
+            // la lista  ordenada para mantener la prioridad después de cada asignación.
+            while (true)
             {
-                //Busca el mejor usuario disponible
+                //obtiene nuevamente los workItems pendientes ordenados
+                var pendingItems = await GetPendingItemsAsync();
+                // si ya no existen pendientes, finaliza
+                if (!pendingItems.Any())
+                    break;
+
+                //siempre toma el primer WorkItem de la lista ordenada
+                var nextItem = pendingItems.First();
+
                 var bestUser = await GetBestUserAsync(users);
-                //si no existe un usuario disponible continúa con el siguiente workItem
+
                 if (bestUser == null)
-                    continue;
-                //asigna el workItem al usuario seleccionado
-                item.AssignedUserId = bestUser.Id;
+                    break;
 
-                //cambio el estado del workItem
-                item.Status = "Assigned";
+                nextItem.AssignedUserId = bestUser.Id;
+                nextItem.Status = "Assigned";
 
-                await _workItemRepository.UpdateAsync(item);
+                await _workItemRepository.UpdateAsync(nextItem);
 
             }
+           
 
         }
 
-        //Obtiene unicmanete los usuarios activos desde el Userservice
+        //Obtiene unicamente los usuarios activos desde el Userservice
         private async Task<List<UserDto>> GetAvailableUsersAsync()
         {
             var users = await _userApiService.GetUsersAsync();

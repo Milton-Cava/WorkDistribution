@@ -2,6 +2,9 @@
   <Folder Name="/docker-compose.yml/">
     <File Path="docker-compose.yml" />
   </Folder>
+  <Folder Name="/Readme/">
+    <File Path="README.md" />
+  </Folder>
   <Project Path="UserService/UserService.csproj" />
   <Project Path="WorkItemService/WorkItemService.csproj" />
 </Solution>
