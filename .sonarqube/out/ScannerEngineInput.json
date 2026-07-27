@@ -1,0 +1,136 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.2.1"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1785188676000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "WorkDistribution"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\.vs\\WorkDistribution.slnx\\config\\applicationhost.config,C:\\repos\\Milton_Cava\\WorkDistribution\\.vs\\WorkDistribution.slnx\\v18\\DocumentLayout.backup.json,C:\\repos\\Milton_Cava\\WorkDistribution\\.vs\\WorkDistribution.slnx\\v18\\DocumentLayout.json,C:\\repos\\Milton_Cava\\WorkDistribution\\docker-compose.yml"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "75687760-7692-CC73-AF30-1BB8A782C710,F8832160-6E8A-C1E0-17C8-08A5783EBD52"
+    },
+    {
+      "key": "75687760-7692-CC73-AF30-1BB8A782C710.sonar.projectKey",
+      "value": "WorkDistribution:75687760-7692-CC73-AF30-1BB8A782C710"
+    },
+    {
+      "key": "75687760-7692-CC73-AF30-1BB8A782C710.sonar.projectName",
+      "value": "WorkItemService"
+    },
+    {
+      "key": "75687760-7692-CC73-AF30-1BB8A782C710.sonar.projectBaseDir",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService"
+    },
+    {
+      "key": "75687760-7692-CC73-AF30-1BB8A782C710.sonar.working.directory",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "75687760-7692-CC73-AF30-1BB8A782C710.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "75687760-7692-CC73-AF30-1BB8A782C710.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "75687760-7692-CC73-AF30-1BB8A782C710.sonar.sources",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Controllers\\AssignmentController.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Controllers\\WorkItemsController.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Data\\ApplicationDbContext.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\DTOs\\CreateWorkItemDto.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\DTOs\\UserDto.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\DTOs\\WorkItemBase.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\DTOs\\WorkItemDto.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Interfaces\\IAssignmentService.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Interfaces\\IWorkItemRepository.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Interfaces\\IWorkItemService.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Migrations\\20260724001819_InitialCreate.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Migrations\\20260724001819_InitialCreate.Designer.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Migrations\\20260725183650_AddAssignedUserId.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Migrations\\20260725183650_AddAssignedUserId.Designer.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Migrations\\ApplicationDbContextModelSnapshot.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Models\\WorkItem.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Program.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Repositores\\WorkItemRepository.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Services\\AssignmentService.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Services\\UserApiService.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Services\\WorkItemServiceManager.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\WorkItemService.GlobalUsings.g.cs,\"C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs\",C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\WorkItemService.AssemblyInfo.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\WorkItemService.MvcApplicationPartsAssemblyInfo.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\appsettings.Development.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\appsettings.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\WorkItemService.http,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\Properties\\launchSettings.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\project.assets.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\WorkItemService.csproj.nuget.dgspec.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\bin\\Debug\\net10.0\\appsettings.Development.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\bin\\Debug\\net10.0\\appsettings.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\bin\\Debug\\net10.0\\WorkItemService.deps.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\bin\\Debug\\net10.0\\WorkItemService.runtimeconfig.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\bin\\Debug\\net10.0\\WorkItemService.staticwebassets.endpoints.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\ApiEndpoints.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\rjsmcshtml.dswa.cache.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\rjsmrazor.dswa.cache.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\rpswa.dswa.cache.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\staticwebassets.build.endpoints.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\staticwebassets.build.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\WorkItemService.sourcelink.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\bin\\Debug\\net10.0\\BuildHost-net472\\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\bin\\Debug\\net10.0\\BuildHost-netcore\\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\bin\\Debug\\net10.0\\BuildHost-netcore\\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json,C:\\repos\\Milton_Cava\\WorkDistribution\\WorkItemService\\obj\\Debug\\net10.0\\EndpointInfo\\WorkItemService.json"
+    },
+    {
+      "key": "75687760-7692-CC73-AF30-1BB8A782C710.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "75687760-7692-CC73-AF30-1BB8A782C710.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "75687760-7692-CC73-AF30-1BB8A782C710.sonar.cs.scanner.telemetry",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "F8832160-6E8A-C1E0-17C8-08A5783EBD52.sonar.projectKey",
+      "value": "WorkDistribution:F8832160-6E8A-C1E0-17C8-08A5783EBD52"
+    },
+    {
+      "key": "F8832160-6E8A-C1E0-17C8-08A5783EBD52.sonar.projectName",
+      "value": "UserService"
+    },
+    {
+      "key": "F8832160-6E8A-C1E0-17C8-08A5783EBD52.sonar.projectBaseDir",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\UserService"
+    },
+    {
+      "key": "F8832160-6E8A-C1E0-17C8-08A5783EBD52.sonar.working.directory",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "F8832160-6E8A-C1E0-17C8-08A5783EBD52.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "F8832160-6E8A-C1E0-17C8-08A5783EBD52.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "F8832160-6E8A-C1E0-17C8-08A5783EBD52.sonar.sources",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\appsettings.Development.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\appsettings.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\project.assets.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\UserService.csproj.nuget.dgspec.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Properties\\launchSettings.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\bin\\Debug\\net10.0\\appsettings.Development.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\bin\\Debug\\net10.0\\appsettings.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\bin\\Debug\\net10.0\\UserService.deps.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\bin\\Debug\\net10.0\\UserService.runtimeconfig.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\bin\\Debug\\net10.0\\UserService.staticwebassets.endpoints.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\ApiEndpoints.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\rjsmcshtml.dswa.cache.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\rjsmrazor.dswa.cache.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\rpswa.dswa.cache.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\staticwebassets.build.endpoints.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\staticwebassets.build.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\UserService.sourcelink.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\bin\\Debug\\net10.0\\BuildHost-net472\\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\bin\\Debug\\net10.0\\BuildHost-netcore\\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\bin\\Debug\\net10.0\\BuildHost-netcore\\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\EndpointInfo\\UserService.json,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Controllers\\userController.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Data\\ApplicationDbContext.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\DTOs\\CreateUserDto.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\DTOs\\UserBaseDto.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\DTOs\\UserDto.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Interfaces\\IUserRepository.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Interfaces\\IUserService.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Migrations\\20260723212701_InitialCreate.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Migrations\\20260723212701_InitialCreate.Designer.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Migrations\\ApplicationDbContextModelSnapshot.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Models\\User.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Program.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Repositories\\UserRepository.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\Services\\UserService.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\UserService.GlobalUsings.g.cs,\"C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs\",C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\UserService.AssemblyInfo.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\obj\\Debug\\net10.0\\UserService.MvcApplicationPartsAssemblyInfo.cs,C:\\repos\\Milton_Cava\\WorkDistribution\\UserService\\UserService.http"
+    },
+    {
+      "key": "F8832160-6E8A-C1E0-17C8-08A5783EBD52.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\.sonarqube\\out\\1"
+    },
+    {
+      "key": "F8832160-6E8A-C1E0-17C8-08A5783EBD52.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\.sonarqube\\out\\1\\Issues.json"
+    },
+    {
+      "key": "F8832160-6E8A-C1E0-17C8-08A5783EBD52.sonar.cs.scanner.telemetry",
+      "value": "C:\\repos\\Milton_Cava\\WorkDistribution\\.sonarqube\\out\\1\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}
